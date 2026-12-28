@@ -20,7 +20,6 @@ The four principles covered are:
 
 Each question is implemented in a separate folder with its own classes and test program.
 
-⸻
 
 QUESTION 1: ENCAPSULATION
 
@@ -33,7 +32,7 @@ php index.php
 
 Expected output
 
-===== QUESTION 1: ENCAPSULATION =====
+QUESTION 1: ENCAPSULATION 
 Student Name: Atiku Kausar Osman
 Student ID: 22450984
 Adding Valid Scores:
@@ -74,7 +73,6 @@ The studentId property is public so that other parts of the program can access t
 
 The scores property is private to protect the student’s academic scores. Scores can only be added through the addScore() method, which validates the course code and score before storing them.
 
-⸻
 
 QUESTION 2: INHERITANCE
 
@@ -87,7 +85,7 @@ php index.php
 
 Expected output
 
-===== QUESTION 2: INHERITANCE =====
+ QUESTION 2: INHERITANCE 
 Product Summaries:
 Jasmine Rice 5kg (FD-001) - GHS 120.00 | Expiry Date: 2025-12-01
 Milk Powder (FD-002) - GHS 85.00 | Expiry Date: 2027-12-31
@@ -130,7 +128,6 @@ The question states that getSummary() should be final in Product while also requ
 
 I made getSummary() non-final in Product to allow the required subclass implementations. The getSku() and getPrice() methods remain final.
 
-⸻
 
 QUESTION 3: POLYMORPHISM
 
@@ -143,7 +140,7 @@ php index.php
 
 Expected output
 
-===== QUESTION 3: POLYMORPHISM =====
+QUESTION 3: POLYMORPHISM 
 Payment: MTN Mobile Money (0241234567) | Amount: GHS 200.00 | Fee: GHS 2.00 | Total: GHS 202.00
 Payment: Card ending in 3456 | Amount: GHS 200.00 | Fee: GHS 5.00 | Total: GHS 205.00
 Payment: Cash | Amount: GHS 200.00 | Fee: GHS 0.00 | Total: GHS 200.00
@@ -172,8 +169,6 @@ The class would implement getName() and getFee() according to the requirements o
 
 I would not need to change the existing checkout() function or the existing payment classes.
 
-⸻
-
 QUESTION 4: ABSTRACTION
 
 Report Exporters
@@ -201,7 +196,7 @@ Expected Markdown report
 | Abdul | STAT 221 | 78 |
 | Amina | MATH 223 | 92 |
 Total records: 3
-Generated on [execution date]
+Generated on December 28
 
 Generated files
 
@@ -236,15 +231,12 @@ Trait – Timestampable
 
 The trait provides reusable functionality. It contains the stamp() method, which generates the report timestamp.
 
-⸻
 
 AI TOOL DECLARATION
 
-I used ChatGPT as an AI tool to assist with understanding the assignment requirements, identifying possible errors and explaining the four principles of Object-Oriented Programming.
+I used ChatGPT as an AI tool to assist with understanding the assignment requirements, identifying possible errors and explaining the four principles of Object-Oriented Programming and how I Can actually use it.
 
-I reviewed the code and used the test programs to understand how the classes, properties, methods, interfaces and functions work.
-
-⸻
+I also used it to understand how the classes, properties, methods, interfaces and functions work.
 
 CONCLUSION
 
